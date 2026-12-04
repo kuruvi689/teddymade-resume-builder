@@ -1,16 +1,28 @@
-MIT License
+Teddymade License (MIT terms + branding condition)
 
-Copyright (c) 2026 Teddymade contributors
+Copyright (c) 2026 Teddymade
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of the
+Software, including for commercial purposes and including earning money from it,
+without any fee, royalty or credit owed to the copyright holder, subject to the
+following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. BRANDING MUST NOT BE CHANGED. The "Teddymade" and "Teddy" names, the tagline
+   ("Not readymade. It's Teddymade."), the logo and icons (public/logo.jpg and
+   public/icons/), and the visible brand name in the app (navigation bar, footer,
+   page titles, manifest and install name) are the Software's branding. You may
+   not remove, replace, hide, rename or rebrand them, and you may not present the
+   Software or a derivative of it under any other name. You may add your own
+   content (for example a "hosted by" line), but the Teddymade branding must stay
+   in place and be at least as prominent as before.
+
+2. The above copyright notice and this license text must be included in all
+   copies or substantial portions of the Software.
+
+3. Anything you build that does not keep the branding in condition 1 is not
+   licensed under these terms.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

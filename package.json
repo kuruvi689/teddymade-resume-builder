@@ -35,6 +35,6 @@
     "vite": "^6.2.0",
     "vite-plugin-pwa": "^0.21.1"
   },
-  "license": "MIT",
-  "description": "Free, open-source AI resume builder for students"
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "Free AI resume builder for students (Teddymade)"
 }

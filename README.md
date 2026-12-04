@@ -1,6 +1,6 @@
 # Teddymade Resume Builder
 
-A free, open-source AI resume builder for **students**. Build a resume, get honest HR-style feedback, practice mock interviews and follow a free learning path.
+A free, source-open AI resume builder for **students**, built under the name **Teddy**. Build a resume, get honest HR-style feedback, practice mock interviews and follow a free learning path.
 
 > **Best on a laptop or PC.** The app is mobile responsive and works on phones, but editing a resume side by side with the live preview is much easier on a larger screen.
 
@@ -61,8 +61,12 @@ Agent notes:
 
 ## Contributing
 
-Issues and pull requests are welcome. Please keep the app student-focused and free of paid or admin-only features.
+Issues and pull requests are welcome. Please keep the app student-focused and keep the Teddymade branding intact.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). AI feedback is guidance, not a guarantee of interviews or offers.
+Free to use, modify and even earn money with. No fee, no credit, no permission needed. **One rule: you may not change the Teddymade branding** (name, tagline, logo, icons and the brand shown in the app). Everything else is yours to change. Full text in [LICENSE](LICENSE).
+
+Note: because of the branding rule this is "source-available", not an OSI-approved open-source license like plain MIT.
+
+AI feedback is guidance, not a guarantee of interviews or offers.
