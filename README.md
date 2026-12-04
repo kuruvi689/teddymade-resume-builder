@@ -1,5 +1,7 @@
 # Teddymade Resume Builder
 
+**Try it free: [teddycubed-resume-builder.vercel.app](https://teddycubed-resume-builder.vercel.app)**
+
 A free, source-open AI resume builder for **students**, built under the name **Teddy**. Build a resume, get honest HR-style feedback, practice mock interviews and follow a free learning path.
 
 > **Best on a laptop or PC.** The app is mobile responsive and works on phones, but editing a resume side by side with the live preview is much easier on a larger screen.
